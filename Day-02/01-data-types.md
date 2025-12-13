@@ -1,6 +1,6 @@
 # Data Types
 
-In programming, a data type is a classification or categorization that specifies which type of value a variable can hold. Data types are essential because they determine how data is stored in memory and what operations can be performed on that data. Python, like many programming languages, supports several built-in data types. Here are some of the common data types in Python:
+A data type tells what kind of value a variable can store, such as numbers, text, or True/False. It also decides how the data is stored and what operations can be done on it. Python has built-in data types like int, float, string, list, tuple, dictionary, set, boolean, and None.
 
 1. **Numeric Data Types:**
    - **int**: Represents integers (whole numbers). Example: `x = 5`
