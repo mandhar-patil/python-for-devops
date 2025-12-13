@@ -11,5 +11,5 @@ result2 = num1 % num2
 print("Modulus (Remainder):", result2)
 
 # Absolute Value
-result3 = abs(-7)
+result3 = abs(-7)                         # abs() converts a number to positive value.
 print("Absolute Value:", result3)
